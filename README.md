@@ -25,16 +25,44 @@
 ![alt text](zabbix_screen_1_1.png)
 ![alt text](zabbix_screen_1_2.png) 
 
-
+```git add README.md zabbix_screen_1_1.png```
+```git add README.md zabbix_screen_1_2.png```
+```git commit -m "Добавлено описание и скриншот Zabbix"```
+```git push origin main```
 
 ---
 
 ### Задание 2
 
+Установите Zabbix Agent на два хоста.
+
+### Процесс выполнения
+
+1. Выполняя ДЗ, сверяйтесь с процессом отражённым в записи лекции.
+2. Установите Zabbix Agent на 2 вирт.машины, одной из них может быть ваш Zabbix Server.
+3. Добавьте Zabbix Server в список разрешенных серверов ваших Zabbix Agentов.
+4. Добавьте Zabbix Agentов в раздел Configuration > Hosts вашего Zabbix Servera.
+5. Проверьте, что в разделе Latest Data начали появляться данные с добавленных агентов.
+
+### Требования к результатам
+
+1. Приложите в файл README.md скриншот раздела Configuration > Hosts, где видно, что агенты подключены к серверу
+2. Приложите в файл README.md скриншот лога zabbix agent, где видно, что он работает с сервером
+3. Приложите в файл README.md скриншот раздела Monitoring > Latest data для обоих хостов, где видны поступающие от агентов данные.
+4. Приложите в файл README.md текст использованных команд в GitHub
+
+### Ответ:
 
 
-![Название скриншота 2](ссылка на скриншот 2)`
+![alt text](agent_log.png)
+![alt text](hosts_status.png)
+![alt text](latest_data.png)
 
+```git add README.md agent_log.png```
+```git add README.md hosts_status.png```
+```git add README.md latest_data.png```
+```git commit -m "feat: Задание 2 со скриншотами и логами"```
+```git push origin main```
 
 ---
 
