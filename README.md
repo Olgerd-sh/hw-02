@@ -23,11 +23,15 @@
 
 
 ![alt text](zabbix_screen_1_1.png)
+
 ![alt text](zabbix_screen_1_2.png) 
 
 ```git add README.md zabbix_screen_1_1.png```
+
 ```git add README.md zabbix_screen_1_2.png```
+
 ```git commit -m "Добавлено описание и скриншот Zabbix"```
+
 ```git push origin main```
 
 ---
@@ -55,13 +59,19 @@
 
 
 ![alt text](agent_log.png)
+
 ![alt text](hosts_status.png)
+
 ![alt text](latest_data.png)
 
 ```git add README.md agent_log.png```
+
 ```git add README.md hosts_status.png```
+
 ```git add README.md latest_data.png```
+
 ```git commit -m "feat: Задание 2 со скриншотами и логами"```
+
 ```git push origin main```
 
 ---
